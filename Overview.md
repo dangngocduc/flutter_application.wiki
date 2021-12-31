@@ -1,7 +1,7 @@
 ![Overview](https://i.imgur.com/Gf1suP2.png)
 
 ## UI Layer
-Là layer chịu trách nhiệm cho việc định nghĩa các page, route, widget và logic quản lý state của các page(BLoC)
+Là layer chịu trách nhiệm cho việc định nghĩa các `page`, `route`, `widget` và logic quản lý state của các page(BLoC).
 
 ## Domain Layer
 Là layer chịu trách nhiệm định nghĩa các nghiệp vụ của ứng dụng trong đó:  
@@ -23,6 +23,10 @@ abstract class CartRepository {
   
 }
 ```
+
+`entity`: địng nghĩa các getter/setter của thuộc tính của đối tượng được mô tả theo design hoặc nghiệp vụ cần làm. đây phải là 1 abstract class
+
+Ví dụ: 
 ## Data Layer
 
 
