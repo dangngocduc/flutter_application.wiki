@@ -1,9 +1,9 @@
 ![Overview](https://i.imgur.com/Gf1suP2.png)
 
-## UI Layer: 
+## UI Layer
 Là layer chịu trách nhiệm cho việc định nghĩa các page, route, widget và logic quản lý state của các page(BLoC)
 
-## Domain Layer:
+## Domain Layer
 Là layer chịu trách nhiệm định nghĩa các nghiệp vụ của ứng dụng trong đó:  
 `Usecase(optional)` : sử dụng 2 hoặc nhiều repository để thực hiện 1 việc bất kỳ.  
 
@@ -23,7 +23,7 @@ abstract class CartRepository {
   
 }
 ```
-## Data Layer:
+## Data Layer
 
 
 
