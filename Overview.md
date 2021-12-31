@@ -40,10 +40,18 @@ abstract class ProductModel {
   
   String get productImage;
 }
-
 ```
 
 ## Data Layer
+Đây là layer sẽ trực tiếp làm việc thao tác với API - Database. ở layer này sẽ có có 3 thành phần:
+1. `dto`   
+chứa các `implement` của model trong domain layer và các dto khác như `request`, `response`.
+2. `datasource`    
+chứa các `datasource` của `repository` sẽ dùng như `remote_data_source` (`api_service`), `local_data_source`.
+3. `repository`    
+Chứa các implement của repository trong domain layer. 
+
+
 
 
 
