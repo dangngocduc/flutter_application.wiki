@@ -1,0 +1,30 @@
+![Overview](https://i.imgur.com/Gf1suP2.png)
+
+## UI Layer: 
+Là layer chịu trách nhiệm cho việc định nghĩa các page, route, widget và logic quản lý state của các page(BLoC)
+
+## Domain Layer:
+Là layer chịu trách nhiệm định nghĩa các nghiệp vụ của ứng dụng trong đó:  
+`Usecase(optional)` : sử dụng 2 hoặc nhiều repository để thực hiện 1 việc bất kỳ.  
+
+`Repository`: định nghĩa các `function` truy cập đến `datasource`, đây phải là 1 asbtract class.
+
+Ví dụ: chúng ta làm tính năng quản lý giỏ hàng (`Cart`). Vậy ở `CartPage` user có thể thao tác những gì liên quan đến `Cart`?   
+Hãy định nghĩa hết tất cả trong 1 abstract class là `CartRepository`. `CartRepository` sẽ chỉ quan tâm là `Bloc/UI` cần gì? thời điểm này chúng ta chưa quan tâm đến việc làm như nào? làm như nào sẽ được thực hiện ở tầng [Data Layer](https://github.com/dangngocduc/flutter_application/wiki/_new#data-layer) thông qua 1 class là `CartRepositoryImpl` sẽ bàn sau.
+
+```
+abstract class CartRepository {
+  
+  Future<CartItemModel> addItem(ProductModel product);
+  
+  Future removeItem(ProductModel product);
+  
+  Future<List<CartItemModel>> getCart();
+  
+}
+```
+## Data Layer:
+
+
+
+
