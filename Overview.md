@@ -27,6 +27,22 @@ abstract class CartRepository {
 `entity`: địng nghĩa các getter/setter của thuộc tính của đối tượng được mô tả theo design hoặc nghiệp vụ cần làm. đây phải là 1 abstract class
 
 Ví dụ: 
+Đối với Product, theo design chúng chỉ cần quan tâm về `productName`, `productImage`, `price`, `salePrice`
+
+Như vậy hãy tạo 1 `product_model` như sau :
+```
+abstract class ProductModel {
+  String get productName;
+
+  double get price;
+
+  double get salePrice;
+  
+  String get productImage;
+}
+
+```
+
 ## Data Layer
 
 
