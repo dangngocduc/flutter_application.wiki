@@ -51,6 +51,10 @@ chứa các `datasource` của `repository` sẽ dùng như `remote_data_source`
 3. `repository`    
 Chứa các implement của repository trong domain layer. 
 
+Example: 
+
+![Demo Cart](https://i.imgur.com/oYCAW2q.png)
+
 
 
 
