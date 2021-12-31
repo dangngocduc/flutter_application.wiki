@@ -1,4 +1,4 @@
-![Overview](https://i.imgur.com/Gf1suP2.png)
+![Overview](https://i.imgur.com/Vk3c5xD.png)
 
 ## UI Layer
 Là layer chịu trách nhiệm cho việc định nghĩa các `page`, `route`, `widget` và logic quản lý state của các page(BLoC).
