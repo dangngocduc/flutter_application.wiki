@@ -53,7 +53,7 @@ Chứa các implement của repository trong domain layer.
 
 Example: 
 
-![Demo Cart](https://i.imgur.com/qQ08B3Z.png)
+![Demo Cart](https://i.imgur.com/No8zTtn.png)
 
 
 
